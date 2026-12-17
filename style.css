@@ -1,9 +1,9 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#ecebe7;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#333}
 .hrl{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:clip;background:linear-gradient(#e4e2dd,#f4f3f0 42%,#e8e6e2);user-select:none}
-.hrl-head{position:absolute;top:34px;left:0;right:0;z-index:2;text-align:center;pointer-events:none}
-.hrl-kicker{margin-bottom:8px;font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:#8a8782}
-.hrl-head h1{font-size:clamp(28px,4.2vw,46px);font-weight:500;letter-spacing:.02em;color:#1a1a1a}
+.hrl-head{position:absolute;top:34px;left:0;right:0;z-index:5;display:flex;flex-direction:column;align-items:center;width:100%;text-align:center;pointer-events:none}
+.hrl-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:#8a8782}
+.hrl-head h1{margin:0;font-size:clamp(28px,4.2vw,46px);font-weight:500;letter-spacing:.02em;text-align:center;color:#1a1a1a}
 .hrl-stage{position:relative;width:100%;touch-action:pan-y;cursor:grab}
 .hrl-stage.is-over{cursor:pointer}
 .hrl-stage.is-drag{cursor:grabbing}
